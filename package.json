@@ -13,7 +13,7 @@
   "scripts": {
     "dev": "parcel --open",
     "clean": "rm -rf docs",
-    "build": "pnpm clean && pnpm build:storage && parcel build",
+    "build": "pnpm clean && pnpm build:storage && parcel build --no-cache",
     "build:storage": "mkdir docs && cp -r src/static/* docs/",
     "lint:css": "stylelint --cache 'src/**/*.css'",
     "format": "prettier --write --cache src",
@@ -27,6 +27,8 @@
     }
   },
   "dependencies": {
+    "@fontsource/anton": "^5.3.1",
+    "@fortawesome/fontawesome-free": "^6.7.2",
     "postcss": "^8.4.47",
     "tailwindcss": "^3.4.13"
   },
